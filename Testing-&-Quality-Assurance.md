@@ -32,9 +32,15 @@ npm test
 14. Testing Input Sanitization & XSS Neutralization (4/4)
 15. Testing Budget Ceiling & Over-Budget Alerting (2/2)
 16. Testing Headcount Aggregation & Catering Capacity (1/1)
+17. Testing Multi-Currency Financial Formatter (5/5)
+18. Testing Percentage Math & Division-by-Zero Guards (4/4)
+19. Testing Event Lifecycle State Machine Transitions (5/5)
+20. Testing Advanced Unicode, Null Byte & Injection Stripping (3/3)
+21. Testing Task Urgency Weightings & Sorting (2/2)
+22. Testing RFC 7807 Error Envelope Validation (3/3)
 
 =======================================================
-   TEST RESULTS: 39 PASSED, 0 FAILED (100% Green)
+   TEST RESULTS: 61 PASSED, 0 FAILED (100% Green)
 =======================================================
 ```
 
