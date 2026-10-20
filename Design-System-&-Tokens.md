@@ -60,5 +60,12 @@ Cards and floating dialogs utilize layered semi-transparent dark backgrounds wit
 ## ♿ Accessibility (a11y) Standards
 
 - **Contrast Ratio**: Primary text (`#F8FAFC`) on Card Background (`#171F35`) achieves an **11.4:1 contrast ratio**, well exceeding the WCAG 2.1 Level AAA threshold of 7:1.
-- **Keyboard Navigation**: All interactive elements (buttons, inputs, tabs, modal triggers) provide visible focus rings (`focus-visible:ring-2 focus-visible:ring-violet-400`).
-- **Screen Reader Support**: All icons rendered via Lucide include descriptive `aria-label` or `aria-hidden="true"` attributes when paired with visible labels.
+- **Keyboard Navigation & Bypass Links**:
+  - Global "Skip to main content" link (`<a href="#main-content">`) enables instant keyboard navigation past navigation sidebars.
+  - All interactive elements provide visible focus rings (`focus-visible:ring-2 focus-visible:ring-violet-400`).
+- **Accessible Dialogs (WCAG 2.1 AA)**:
+  - All modal popups implement `role="dialog"`, `aria-modal="true"`, `aria-labelledby`, and `aria-describedby`.
+  - Keyboard listeners automatically trap focus and dismiss dialogs upon pressing the `Escape` key.
+- **Form Association & Screen Reader Support**:
+  - All form controls explicitly bind `<label htmlFor="...">` to `<input id="...">` with standard `autoComplete` attributes.
+  - All icon-only buttons include descriptive `aria-label` tags, and live notification badges broadcast updates using `role="status"` and `aria-live="polite"`.
