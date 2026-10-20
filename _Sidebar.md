@@ -12,6 +12,7 @@
 ---
 
 ### 🔗 Quick Links
+- [🚀 Live Demo App (Vercel)](https://nifty-franklin.vercel.app)
 - [GitHub Repository](https://github.com/Ranjeet7680/Celebration-Event-Planner)
 - [Main README](https://github.com/Ranjeet7680/Celebration-Event-Planner/blob/main/README.md)
 - [Issues & Roadmap](https://github.com/Ranjeet7680/Celebration-Event-Planner/issues)
